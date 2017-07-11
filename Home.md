@@ -84,6 +84,6 @@ _finish up game_
     * Finish Shop
     * Touch up and Bug fixes
   * Day 3
-    *See if any more things needed to do
+    * See if any more things needed to do
 
 [Back to top ^](#)
